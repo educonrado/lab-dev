@@ -1,0 +1,14 @@
+{
+  "name": "java25-lan-eval",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma LAN offline para evaluaciones de programación en Java 25 con monitoreo en tiempo real y pruebas unitarias JUnit 5.",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix web",
+    "dev": "npm run dev --prefix server",
+    "dev:web": "npm run dev --prefix web",
+    "build": "npm run build --prefix web && npm run build --prefix server",
+    "start": "npm run start --prefix server",
+    "test": "npm test --prefix server"
+  }
+}
