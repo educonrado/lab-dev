@@ -1,6 +1,6 @@
 # Plataforma Developers
 
-Aplicación web ligera y **100% offline** para tomar evaluaciones de programación de **Fundamentos de Java 25** en un laboratorio con red LAN (Windows, ~20 estudiantes simultáneos).
+Aplicación web ligera y **100% offline** para tomar evaluaciones de programación en un laboratorio con red LAN (Windows, ~20 estudiantes simultáneos).
 
 ## Características principales
 - **Acceso restringido por CSV**: importa `correo,cedula[,nombre]` desde el panel docente.
